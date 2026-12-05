@@ -1,5 +1,5 @@
 # Topic8 - NAT, ICMP
-## NAT (network address translation)
+## Network Address Translation (NAT)
 - ![image](attachments/image%2010.png)
 	- ISP may give enterprises a public address block for NAT while a single IP for residential
 - Flow:

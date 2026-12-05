@@ -2,8 +2,8 @@
 ## Hop-to-hop
 Node-to-node delivery of data at the data link layer
 
-## Framing
-At data link layer, encapsulating the network layer data with <font color="#00b0f0">**a header and a trailer to form a frame.**</font>
+## Framing/Encapsulation
+At data link layer, encapsulating the network layer data with <font color="#00b0f0">a header and a trailer to form a frame.</font>
 
 ## Addressing
 Appending **link address (MAC Address)** as part of the header for identifying the source and destination nodes in the network.
